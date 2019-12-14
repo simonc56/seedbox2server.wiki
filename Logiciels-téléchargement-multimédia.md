@@ -100,7 +100,8 @@ installer tous les logiciels d'un coup sur votre serveur
 effectuer des recherches poussées, monitorer, etc...
 * [<span style="text-decoration: underline">Tautulli</span>](https://github.com/Tautulli/Tautulli) : tracking et monitoring pour Plex (anciennement PlexPy) 
 * [<span style="text-decoration: underline">Porthole</span>](https://github.com/Porthole-Project/Porthole) : dashboard pour Plex 
-* [<span style="text-decoration: underline">Ombi</span>](https://github.com/tidusjar/Ombi) : outils de recherche pour Emby et Plex 
+* [<span style="text-decoration: underline">Ombi</span>](https://github.com/tidusjar/Ombi) : outils de recherche de nouveaux contenus pour Emby et Plex. Communique avec Sonarr, Radarr,...
+* [<span style="text-decoration: underline">Plex Requests</span>](https://github.com/lokenx/plexrequests-meteor) : outils de recherche de nouveaux contenus pour Plex. Communique avec Sonarr, Radarr,...
 * [<span style="text-decoration: underline">SyncLounge</span>](https://synclounge.tv/) : synchroniser le visionnage sur Plex avec ses amis
 
 
