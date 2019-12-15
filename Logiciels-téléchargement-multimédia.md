@@ -127,6 +127,14 @@ utiliser le direct download plus facilement
 * [<span style="text-decoration: underline">jdownloader</span>](http://jdownloader.org/) : logiciel de téléchargement en java pour sites de ddl (uptobox, turbobit,...) 
 
 
+**LECTEURS VIDEO TORRENT** 
+
+applications de type Netflix pour visionner pendant le téléchargement en torrent
+* [<span style="text-decoration: underline">PopCorn Time</span>](https://popcorntime.sh/fr/) : logiciel windows/mac/linux/android
+* [<span style="text-decoration: underline">Stremio</span>](https://www.stremio.com/) : logiciel windows/mac/linux
+* [<span style="text-decoration: underline">WebTorrent</span>](https://webtorrent.io/) : logiciel windows/mac/linux
+* [<span style="text-decoration: underline">Flixtor</span>](https://flixtor.life)
+
 **SYNCHRONISATION DE FICHIERS** 
 
 rappatrier ses fichiers vers soi ou sur un serveur, sauvegarder
