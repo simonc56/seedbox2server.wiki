@@ -147,6 +147,7 @@ rappatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 
 **GESTION DE FICHIERS**
 * [<span style="text-decoration: underline">FileBot</span>](https://www.filebot.net/) : renommer ses films et séries tv en masse 
+* [<span style="text-decoration: underline">Tdarr</span>](https://github.com/HaveAGitGat/Tdarr) : transcoder et remuxer automatiquement les fichiers venant de Sonarr, Radarr, Sickrage,... au format vidéo souhaité (par ex. mp4 en H.264 et AAC2.0) 
 * [<span style="text-decoration: underline">MP4 Automator</span>](https://github.com/mdhiggins/sickbeard_mp4_automator) : convertir et retager automatiquement les fichiers venant de Sonarr, Radarr, Sickrage,... au format vidéo souhaité (par ex. mp4 en H.264 et AAC2.0) 
 
 
