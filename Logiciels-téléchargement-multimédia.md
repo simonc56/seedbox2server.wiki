@@ -78,6 +78,7 @@ streamer ses contenus vers PC, tablette, smartphone
 
 réunir tous ses outils de gestion téléchargement sur une page web
 * [<span style="text-decoration: underline">Organizr</span>](https://github.com/causefx/Organizr) : interface web qui regroupe les outils ci-dessus (sonarr, radarr, plex,...) 
+* [<span style="text-decoration: underline">Homer</span>](https://github.com/twolaw/homer) : idem 
 * [<span style="text-decoration: underline">Heimdall</span>](https://github.com/linuxserver/Heimdall) : idem 
 * [<span style="text-decoration: underline">HTPC Manager</span>](https://htpc.io/) : idem 
 * [<span style="text-decoration: underline">Muximux</span>](https://github.com/mescon/Muximux) : idem 
