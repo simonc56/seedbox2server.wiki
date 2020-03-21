@@ -48,6 +48,7 @@ créer sa seedbox soi-même
 * [<span style="text-decoration: underline">rtorrent</span>](https://github.com/rakshasa/rtorrent)/[<span style="text-decoration: underline">flood</span>](https://github.com/jfurrow/flood) : client torrent + interface web 
 * [<span style="text-decoration: underline">Deluge</span>](https://deluge-torrent.org/) : client torrent + interface web
 * [<span style="text-decoration: underline">Transmission</span>](https://transmissionbt.com/) : client torrent + interface web 
+* [<span style="text-decoration: underline">aria2</span>](https://aria2.github.io/) : téléchargement http/ftp/torrent + interface web ([web-ui](https://github.com/ziahamza/webui-aria2))
 * [<span style="text-decoration: underline">rtorrent-ps</span>](https://rtorrent-ps.readthedocs.io/en/latest/) : rtorrent boosté 
 * [<span style="text-decoration: underline">Pyrocore</span>](https://github.com/pyroscope/pyrocore) : outils pour programmer un pilotage poussé de rtorrent 
 
