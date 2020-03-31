@@ -81,6 +81,7 @@ réunir tous ses outils de gestion téléchargement sur une page web
 * [<span style="text-decoration: underline">Organizr</span>](https://github.com/causefx/Organizr) : interface web qui regroupe les outils ci-dessus (sonarr, radarr, plex,...) 
 * [<span style="text-decoration: underline">Homer</span>](https://github.com/twolaw/homer) : idem 
 * [<span style="text-decoration: underline">Heimdall</span>](https://github.com/linuxserver/Heimdall) : idem 
+* [<span style="text-decoration: underline">DashMachine</span>](https://github.com/rmountjoy92/DashMachine) : idem 
 * [<span style="text-decoration: underline">HTPC Manager</span>](https://htpc.io/) : idem 
 * [<span style="text-decoration: underline">Muximux</span>](https://github.com/mescon/Muximux) : idem 
 * [<span style="text-decoration: underline">Monitorr</span>](https://github.com/Monitorr/Monitorr) : idem, avec [logarr](https://github.com/Monitorr/logarr) qui centralise les logs
@@ -150,6 +151,7 @@ rappatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 **GESTION DE FICHIERS**
 * [<span style="text-decoration: underline">FileBot</span>](https://www.filebot.net/) : renommer ses films et séries tv en masse 
 * [<span style="text-decoration: underline">Tdarr</span>](https://github.com/HaveAGitGat/Tdarr) : transcoder et remuxer automatiquement les fichiers venant de Sonarr, Radarr, Sickrage,... au format vidéo souhaité (par ex. mp4 en H.264 et AAC2.0) 
+* [<span style="text-decoration: underline">Handbrake</span>](https://github.com/jlesage/docker-handbrake),  : image docker pour transcoder et remuxer automatiquement les fichiers vidéo... au format vidéo souhaité (par ex. mp4 en H.264 et AAC2.0). Autres images dockers du même auteur [ici](https://jlesage.github.io/docker-apps/) (MakeMKV, MKVToolNix, MediaInfo,...).
 * [<span style="text-decoration: underline">MP4 Automator</span>](https://github.com/mdhiggins/sickbeard_mp4_automator) : convertir et retager automatiquement les fichiers venant de Sonarr, Radarr, Sickrage,... au format vidéo souhaité (par ex. mp4 en H.264 et AAC2.0) 
 
 
