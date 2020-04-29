@@ -115,7 +115,8 @@ superviser sa seedbox depuis son smartphone
 * [<span style="text-decoration: underline">nzb360</span>](https://play.google.com/store/apps/details?id=com.kevinforeman.nzb360&hl=fr) : piloter son client torrent, radarr, sonarr, sickbeard depuis Android 
 * [<span style="text-decoration: underline">CouchKeeper</span>](https://play.google.com/store/apps/details?id=com.bintonet.couchkeeper) : piloter CouchPotato depuis Android 
 * [<span style="text-decoration: underline">NZBManager</span>](https://play.google.com/store/apps/details?id=nl.timkatgert.nzbmanager) : piloter son client torrent, radarr, sonarr, couchpotato, sickbeard,... depuis Android 
-
+* [<span style="text-decoration: underline">Xirvik .torrent to seedbox</span>](https://chrome.google.com/webstore/detail/xirvik-torrent-to-seedbox/gljdkkichjgocpdmiaachhlfccddcjgb) : extension de navigateur ([Firefox](https://addons.mozilla.org/fr/firefox/addon/xirvik-torrent-to-seedbox-uplo/) et [Chrome](https://chrome.google.com/webstore/detail/xirvik-torrent-to-seedbox/gljdkkichjgocpdmiaachhlfccddcjgb)) pour envoyer les torrents directement vers sa seedbox
+* [<span style="text-decoration: underline">Pulsarr</span>](https://addons.mozilla.org/fr/firefox/addon/ffpulsarr/) : extension de navigateur ([Firefox](https://addons.mozilla.org/fr/firefox/addon/ffpulsarr/) et [Chrome](https://github.com/roboticsound/Pulsarr/issues/69)) pour ajouter des films à Radarr, séries à Sonarr
 
 **GRABBER DE PROGRAMMES TV** 
 
