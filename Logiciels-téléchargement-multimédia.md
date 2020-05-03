@@ -38,7 +38,7 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 télécharger les contenus sur les newsgroup binaires 
 * [<span style="text-decoration: underline">SABnzbd</span>](https://sabnzbd.org/) : téléchargement binaires 
 * [<span style="text-decoration: underline">nzbGet</span>](https://nzbget.net/) : téléchargement binaires 
-* [<span style="text-decoration: underline">NZBHydra</span>](https://github.com/theotherp/nzbhydra2) : méta-moteur de recherche pour [nzb](https://fr.wikipedia.org/wiki/NZB) 
+* [<span style="text-decoration: underline">NZBHydra2</span>](https://github.com/theotherp/nzbhydra2) : méta-moteur de recherche pour [nzb] (et torrents)(https://fr.wikipedia.org/wiki/NZB) 
 
 
 **TÉLÉCHARGEURS TORRENT DISTANTS (SEEDBOX)**
@@ -110,7 +110,7 @@ effectuer des recherches poussées, monitorer, etc...
 
 **GESTIONNAIRES DE TÉLÉCHARGEMENTS** 
 
-superviser sa seedbox depuis son smartphone
+superviser sa seedbox à distance
 * [<span style="text-decoration: underline">Transdroid</span>](https://github.com/erickok/transdroid)/[<span style="text-decoration: underline">Transdrone</span>](https://play.google.com/store/apps/details?id=org.transdroid.lite&hl=fr) : piloter son client torrent depuis Android 
 * [<span style="text-decoration: underline">nzb360</span>](https://play.google.com/store/apps/details?id=com.kevinforeman.nzb360&hl=fr) : piloter son client torrent, radarr, sonarr, sickbeard depuis Android 
 * [<span style="text-decoration: underline">CouchKeeper</span>](https://play.google.com/store/apps/details?id=com.bintonet.couchkeeper) : piloter CouchPotato depuis Android 
@@ -141,7 +141,7 @@ applications de type Netflix pour visionner pendant le téléchargement en torre
 
 **SYNCHRONISATION DE FICHIERS** 
 
-rappatrier ses fichiers vers soi ou sur un serveur, sauvegarder
+rapatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 * [<span style="text-decoration: underline">syncthing</span>](https://syncthing.net/) : synchronisation de fichiers entre divers appareils 
 * [<span style="text-decoration: underline">rsync</span>](https://syncthing.net/) : synchronisation de fichiers entre divers appareils (ligne de commande) 
 * [<span style="text-decoration: underline">rClone</span>](https://github.com/ncw/rclone) : synchro avec le cloud 
@@ -159,5 +159,5 @@ rappatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 **SUIVI DE VISIONNAGE** 
 
 garder une trace de ce qu'on a vu, ce qu'il nous reste à voir
-* [<span style="text-decoration: underline">trakt.tv</span>](https://trakt.tv/) : service de gestion de votre collection de films et séries (gérer ce qu'on possède, ce qu'on a vu/pas vu) 
-* [<span style="text-decoration: underline">TVTime</span>](https://www.tvtime.com/fr) : appli pour suivres les séries TV (Android et iOS)</div>
+* [<span style="text-decoration: underline">trakt.tv</span>](https://trakt.tv/) : service de gestion de votre collection de films et séries (gérer ce qu'on possède, ce qu'on a vu/pas vu), compatible avec beaucoup de services et applications
+* [<span style="text-decoration: underline">TVTime</span>](https://www.tvtime.com/fr) : appli mobile pour suivre les séries TV (Android et iOS)</div>
