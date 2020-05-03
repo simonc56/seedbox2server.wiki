@@ -38,7 +38,7 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 télécharger les contenus sur les newsgroup binaires 
 * [<span style="text-decoration: underline">SABnzbd</span>](https://sabnzbd.org/) : téléchargement binaires 
 * [<span style="text-decoration: underline">nzbGet</span>](https://nzbget.net/) : téléchargement binaires 
-* [<span style="text-decoration: underline">NZBHydra2</span>](https://github.com/theotherp/nzbhydra2) : méta-moteur de recherche pour [nzb] (et torrents)(https://fr.wikipedia.org/wiki/NZB) 
+* [<span style="text-decoration: underline">NZBHydra2</span>](https://github.com/theotherp/nzbhydra2) : méta-moteur de recherche pour [nzb](https://fr.wikipedia.org/wiki/NZB) (et torrents) 
 
 
 **TÉLÉCHARGEURS TORRENT DISTANTS (SEEDBOX)**
