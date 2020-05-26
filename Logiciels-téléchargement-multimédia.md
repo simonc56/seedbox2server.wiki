@@ -96,7 +96,8 @@ installer tous les logiciels d'un coup sur votre serveur
 * [<span style="text-decoration: underline">Swizzin</span>](https://swizzin.ltd/) : serveur multimedia tout-en-un, contient contient tout (rutorrent, Deluge, Plex, Radarr, Medusa,...) 
 * [<span style="text-decoration: underline">PlexGuide</span>](https://github.com/PGBlitz/PGBlitz.com) : serveur multimedia tout-en-un, contient tout, avec possibilité d'utiliser GoogleDrive comme stockage 
 * [<span style="text-decoration: underline">Cloudbox</span>](https://github.com/Cloudbox/Cloudbox) : serveur multimedia tout-en-un, contient tout (Sonarr, Radarr, NZBGet, rutorrent,...) 
-
+* [<span style="text-decoration: underline">DockSTARTer</span>](https://dockstarter.com/
+) : script d'installation de plus d'une centaine d'applications en utilisant Docker (Sonarr, Radarr, NZBGet, rutorrent,...) 
 
 **...ET EXTENSIONS** 
 
