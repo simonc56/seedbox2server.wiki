@@ -162,4 +162,5 @@ rapatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 
 garder une trace de ce qu'on a vu, ce qu'il nous reste à voir
 * [<span style="text-decoration: underline">trakt.tv</span>](https://trakt.tv/) : service de gestion de votre collection de films et séries (gérer ce qu'on possède, ce qu'on a vu/pas vu), compatible avec beaucoup de services et applications
+* [<span style="text-decoration: underline">PlexTraktSync</span>](https://github.com/Taxel/PlexTraktSync/) : script de synchronisation Plex-Trakt (fonctionne avec comptes gratuits)</div>
 * [<span style="text-decoration: underline">TVTime</span>](https://www.tvtime.com/fr) : appli mobile pour suivre les séries TV (Android et iOS)</div>
