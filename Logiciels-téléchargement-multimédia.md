@@ -16,7 +16,7 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 **...DE FILMS**
 * [<span style="text-decoration: underline">Couchpotato</span>](https://couchpota.to/) : interface web, pour torrent et nzb 
 * [<span style="text-decoration: underline">Radarr</span>](https://radarr.video/) : basé sur Sonarr, pour torrent et nzb, codé en .NET 
-* [<span style="text-decoration: underline">Watcher3</span>](https://github.com/nosmokingbandit/Watcher3) : interface web, pour torrent et nzb 
+* [<span style="text-decoration: underline">Watcher</span>](https://github.com/barbequesauce/Watcher3) : interface web, pour torrent et nzb 
 * [<span style="text-decoration: underline">Sensorr</span>](https://github.com/thcolin/sensorr) : interface web (projet créé en 2018) 
 * [<span style="text-decoration: underline">Nefarious</span>](https://github.com/lardbit/nefarious) : interface web, utilise Jackett et Transmission, gère aussi les séries tv (projet créé en 2018) 
 
