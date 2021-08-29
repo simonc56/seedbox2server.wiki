@@ -8,14 +8,12 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 **...DE SÉRIES TV**
 * [<span style="text-decoration: underline">Sickbeard</span>](https://sickbeard.com/)/[<span style="text-decoration: underline">Sickrage</span>](https://www.sickrage.ca/)/[<span style="text-decoration: underline">Sickchill</span>](https://github.com/SickChill/SickChill) : interface web, pour torrent et nzb
 * [<span style="text-decoration: underline">Medusa</span>](https://github.com/pymedusa/Medusa) : interface web, clone de Sickbeard 
-* [<span style="text-decoration: underline">Sonarr</span>](https://github.com/Sonarr/Sonarr) : interface web, pour torrent et nzb, codé en .NET (nécessite mono sur linux) 
+* [<span style="text-decoration: underline">Sonarr</span>](https://github.com/Sonarr/Sonarr) : interface web, pour torrent et nzb
 * [<span style="text-decoration: underline">Nefarious</span>](https://github.com/lardbit/nefarious) : interface web, utilise Jackett et Transmission, gère aussi les films (projet créé en 2018) 
-* [<span style="text-decoration: underline">Jackett</span>](https://github.com/Jackett/Jackett) : interface web, fourni des indexeurs de torrent pour Sonarr et Radar, codé en .NET 
-* [<span style="text-decoration: underline">Cardigann</span>](https://github.com/cardigann/cardigann) : comme Jackett mais codé en Go 
 
 **...DE FILMS**
 * [<span style="text-decoration: underline">Couchpotato</span>](https://couchpota.to/) : interface web, pour torrent et nzb 
-* [<span style="text-decoration: underline">Radarr</span>](https://radarr.video/) : basé sur Sonarr, pour torrent et nzb, codé en .NET 
+* [<span style="text-decoration: underline">Radarr</span>](https://radarr.video/) : basé sur Sonarr, pour torrent et nzb
 * [<span style="text-decoration: underline">Watcher</span>](https://github.com/barbequesauce/Watcher3) : interface web, pour torrent et nzb 
 * [<span style="text-decoration: underline">Sensorr</span>](https://github.com/thcolin/sensorr) : interface web (projet créé en 2018) 
 * [<span style="text-decoration: underline">Nefarious</span>](https://github.com/lardbit/nefarious) : interface web, utilise Jackett et Transmission, gère aussi les séries tv (projet créé en 2018) 
@@ -109,6 +107,9 @@ effectuer des recherches poussées, monitorer, etc...
 * [<span style="text-decoration: underline">Overseer</span>](https://github.com/sct/overseerr) : outils de recherche de nouveaux contenus pour Plex. Communique avec Sonarr, Radarr,...
 * [<span style="text-decoration: underline">Requestrr</span>](https://github.com/darkalfx/requestrr) : chatbot pour rechercher de nouveaux contenus pour Sonarr, Radarr, Ombi. Via Discord ou Siri.
 * [<span style="text-decoration: underline">SyncLounge</span>](https://synclounge.tv/) : synchroniser le visionnage sur Plex avec ses amis
+* [<span style="text-decoration: underline">Jackett</span>](https://github.com/Jackett/Jackett) : interface web, fourni des indexeurs de torrent pour Sonarr et Radarr
+* [<span style="text-decoration: underline">Cardigann</span>](https://github.com/cardigann/cardigann) : comme Jackett mais codé en Go 
+* [<span style="text-decoration: underline">Prowlarr</span>](https://github.com/Prowlarr/Prowlarr) : interface web, fourni des indexeurs de torrent et nzb pour Sonarr et Radarr (projet créé en 2021)
 
 
 **GESTIONNAIRES DE TÉLÉCHARGEMENTS** 
