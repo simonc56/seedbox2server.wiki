@@ -110,7 +110,7 @@ effectuer des recherches poussées, monitorer, etc...
 * [<span style="text-decoration: underline">Jackett</span>](https://github.com/Jackett/Jackett) : interface web, fourni des indexeurs de torrent pour Sonarr et Radarr
 * [<span style="text-decoration: underline">Cardigann</span>](https://github.com/cardigann/cardigann) : comme Jackett mais codé en Go 
 * [<span style="text-decoration: underline">Prowlarr</span>](https://github.com/Prowlarr/Prowlarr) : interface web, fourni des indexeurs de torrent et nzb pour Sonarr et Radarr (projet créé en 2021)
-
+* [<span style="text-decoration: underline">FlareSolverr</span>](https://github.com/FlareSolverr/FlareSolverr/) : proxy pour contourner la protection CloudFlare des indexeurs (utilisé par Jackett et Prowlarr)
 
 **GESTIONNAIRES DE TÉLÉCHARGEMENTS** 
 
