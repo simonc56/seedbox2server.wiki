@@ -112,7 +112,7 @@ effectuer des recherches poussées, monitorer, etc...
 * [<span style="text-decoration: underline">Cardigann</span>](https://github.com/cardigann/cardigann) : comme Jackett mais codé en Go 
 * [<span style="text-decoration: underline">Prowlarr</span>](https://github.com/Prowlarr/Prowlarr) : interface web, fourni des indexeurs de torrent et nzb pour Sonarr et Radarr (projet créé en 2021)
 * [<span style="text-decoration: underline">FlareSolverr</span>](https://github.com/FlareSolverr/FlareSolverr/) : proxy pour contourner la protection CloudFlare des indexeurs (utilisé par Jackett et Prowlarr)
-* [<span style="text-decoration: underline">rtorrent-disk-checker</span>](https://github.com/twolaw/rtorrent-disk-checker) : supprime les anciens torrents au besoin suivant des règles prédéfinies (utile pour seedbox avec espace limité)
+* [<span style="text-decoration: underline">rtorrent-disk-checker</span>](https://github.com/twolaw/rtorrent-disk-checker) : supprime les anciens torrents suivant des règles prédéfinies (utile pour seedbox avec espace limité)
 
 **GESTIONNAIRES DE TÉLÉCHARGEMENTS** 
 
