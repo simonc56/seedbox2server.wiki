@@ -154,6 +154,7 @@ rapatrier ses fichiers vers soi ou sur un serveur, sauvegarder
 * [<span style="text-decoration: underline">syncthing</span>](https://syncthing.net/) : synchronisation de fichiers entre divers appareils 
 * [<span style="text-decoration: underline">rsync</span>](https://syncthing.net/) : synchronisation de fichiers entre divers appareils (ligne de commande) 
 * [<span style="text-decoration: underline">rClone</span>](https://github.com/ncw/rclone) : synchro avec le cloud 
+* [<span style="text-decoration: underline">Seedsync</span>](https://github.com/ipsingh06/seedsync) : rapatrier ses fichiers via lftp avec une interface web
 * [<span style="text-decoration: underline">SeaFile</span>](https://www.seafile.com/en/home/) : synchro avec son propre serveur de fichiers 
 * [<span style="text-decoration: underline">PlexDrive</span>](https://github.com/dweidenfeld/plexdrive) : utiliser Google Drive comme stockage pour Plex 
 
