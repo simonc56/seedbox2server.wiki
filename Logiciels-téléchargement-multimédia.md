@@ -27,7 +27,7 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 * [<span style="text-decoration: underline">Bazarr</span>](https://github.com/morpheus65535/bazarr) : basé sur Sonarr 
 
 <span style="color: rgb(71, 85, 119)">**...DE LIVRES**</span> 
-* [<span style="text-decoration: underline">Mylar</span>](https://github.com/evilhero/mylar) : comic books, pour torrent et nzb 
+* [<span style="text-decoration: underline">Mylar</span>](https://github.com/mylar3/mylar3) : comic books, pour torrent et nzb 
 * [<span style="text-decoration: underline">LazyLibrarian</span>](https://gitlab.com/LazyLibrarian/LazyLibrarian) : livres, pour torrent et nzb 
 
 
