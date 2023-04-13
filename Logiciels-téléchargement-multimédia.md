@@ -4,6 +4,7 @@ Pour info, voici la liste de tous les logiciels qui permettent de trouver/télé
 
 **...GENERALISTE**
 * [<span style="text-decoration: underline">flexget</span>](http://flexget.com/) : se configure en [YAML](https://fr.wikipedia.org/wiki/YAML), pour torrent et [nzb](https://fr.wikipedia.org/wiki/NZB) 
+* [<span style="text-decoration: underline">autobrr</span>](https://autobrr.com/) : se configure en [TOML](https://fr.wikipedia.org/wiki/TOML) + interface web, pour torrent et nzb
 
 **...DE SÉRIES TV**
 * [<span style="text-decoration: underline">Sickbeard</span>](https://sickbeard.com/)/[<span style="text-decoration: underline">Sickrage</span>](https://www.sickrage.ca/)/[<span style="text-decoration: underline">Sickchill</span>](https://github.com/SickChill/SickChill) : interface web, pour torrent et nzb
