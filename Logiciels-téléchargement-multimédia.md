@@ -83,6 +83,7 @@ réunir tous ses outils de gestion téléchargement sur une page web
 * [<span style="text-decoration: underline">Homer</span>](https://github.com/bastienwirtz/homer) : idem 
 * [<span style="text-decoration: underline">Heimdall</span>](https://github.com/linuxserver/Heimdall) : idem 
 * [<span style="text-decoration: underline">DashMachine</span>](https://github.com/rmountjoy92/DashMachine) : idem 
+* [<span style="text-decoration: underline">Dashy</span>](https://dashy.to/) : idem 
 * [<span style="text-decoration: underline">HTPC Manager</span>](https://htpc.io/) : idem 
 * [<span style="text-decoration: underline">Muximux</span>](https://github.com/mescon/Muximux) : idem 
 * [<span style="text-decoration: underline">Monitorr</span>](https://github.com/Monitorr/Monitorr) : idem, avec [logarr](https://github.com/Monitorr/logarr) qui centralise les logs
