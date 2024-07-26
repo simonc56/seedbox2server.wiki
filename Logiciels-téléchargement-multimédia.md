@@ -112,7 +112,7 @@ effectuer des recherches poussées, monitorer, etc...
 * [<span style="text-decoration: underline">Petio</span>](https://petio.tv/) : outils de recherche de nouveaux contenus pour Plex. Communique avec Sonarr, Radarr,...
 * [<span style="text-decoration: underline">Requestrr</span>](https://github.com/darkalfx/requestrr) : chatbot pour rechercher de nouveaux contenus pour Sonarr, Radarr, Ombi. Via Discord ou Siri.
 * [<span style="text-decoration: underline">Gaps</span>](https://github.com/JasonHHouse/gaps) : trouve les films manquants dans votre bibliothèque Plex
-* [<span style="text-decoration: underline">Plex-Meta-Manager</span>](https://github.com/meisnate12/Plex-Meta-Manager) : MAJ des metadata Plex, création auto de collections et playlists
+* [<span style="text-decoration: underline">Kometa</span>](https://kometa.wiki/en/latest/) : MAJ des metadata Plex, création auto de collections et playlists (anciennement Plex-Meta-Manager)
 * [<span style="text-decoration: underline">SyncLounge</span>](https://synclounge.tv/) : synchroniser le visionnage sur Plex avec ses amis
 * [<span style="text-decoration: underline">Jackett</span>](https://github.com/Jackett/Jackett) : interface web, fourni des indexeurs de torrent pour Sonarr et Radarr
 * [<span style="text-decoration: underline">Cardigann</span>](https://github.com/cardigann/cardigann) : comme Jackett mais codé en Go 
